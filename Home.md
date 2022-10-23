@@ -9,30 +9,57 @@
 ### 3) api/v1/exponent/<int:pk>
 Вывод конкретного экспонента по primary key + обновление этого экспонента
 
-4) api/v1/categories
+### 4) api/v1/categories
 Вывод всех категорий и добавление новой
 
-5) api/v1/category/<int:pk>
+### 5) api/v1/category/<int:pk>
 Вывод конкретной категории по primary key + обновление этой категории
 
-6) api/v1/products
+### 6) api/v1/products
 Вывод всех продуктов и добавление нового
 
-7) api/v1/product/<int:pk>
+### 7) api/v1/product/<int:pk>
 Вывод конкретного продукта по primary key + обновление этого продукта
 
-8) api/v1/cases
+### 8) api/v1/cases
 Вывод всех кейсов и добавление нового
 
-9) api/v1/case/<int:pk>
+### 9) api/v1/case/<int:pk>
 Вывод конкретного кейса по primary key + обновление этого кейса
 
-10)api/v1/partners
+### 10) api/v1/partners
 Вывод всех партнеров и добавление нового
 
-11) api/v1/partner/<int:pk>
+### 11) api/v1/partner/<int:pk>
 Вывод конкретного партнера по primary key + обновление этого партнера
 
-12) 
+### 12) api/v1/reviews
+Вывод всех отзывов и добавление нового
+
+### 13) api/v1/review/<int:pk>
+Вывод конкретного отзыва по primary key + обновление этого отзыва
+
+### 14) api/v1/publucations
+Вывод всех публикаций и добавление новой
+
+### 15) api/v1/publucation/<int:pk>
+Вывод конкретной публикации по primary key + обновление этой публикации
+
+### 16) api/v1/locations
+Вывод всех локаций и добавление новой
+
+### 17) api/v1/location/<int:pk>
+Вывод конкретной локации по primary key + обновление этой локации
+
+### 18) api/v1/catalogs
+Вывод всех каталогов и добавление нового
+
+### 19) api/v1/catalog/<int:pk>
+Вывод конкретного каталога по primary key + обновление этого каталога
+
+
+
+
+
 
 
